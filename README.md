@@ -4,9 +4,9 @@
 
 A Home Assistant integration that predicts sunset quality using [sunset-predictor.com](https://sunset-predictor.com).
 
-| Minimal | With weather details |
+| Full | Compact and tile |
 |:---:|:---:|
-| ![Minimal view](images/sunset-predictor-card-mini.png) | ![Full view](images/sunset-predictor-card-full.png) |
+| ![Full layout](images/card-full-dark.png) | ![Compact and tile layouts](images/card-compact-tile-dark.png) |
 
 *Screenshots from the companion [sunset-predictor-card](https://github.com/mishasyrbu/sunset-predictor-card)*
 
