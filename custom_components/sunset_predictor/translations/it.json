@@ -33,5 +33,12 @@
         }
       }
     }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "Prossimo evento solare"
+      }
+    }
   }
 }
