@@ -1,0 +1,3 @@
+# Home Assistant test harness for custom integrations. It pins the matching
+# Home Assistant version; this release needs Python 3.13.
+pytest-homeassistant-custom-component==0.13.316

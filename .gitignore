@@ -11,3 +11,6 @@ build/
 *.log
 *.env
 .claude
+.pytest_cache/
+venv/
+.venv/

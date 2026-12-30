@@ -39,6 +39,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         lang=lang,
         scan_interval=scan_interval,
     )
+    entry.async_on_unload(coordinator.async_cancel_switch_refresh)
     await coordinator.async_config_entry_first_refresh()
 
     hass.data.setdefault(DOMAIN, {})[entry.entry_id] = coordinator

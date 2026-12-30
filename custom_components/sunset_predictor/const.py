@@ -24,3 +24,8 @@ SUPPORTED_LANGUAGES = {
 
 API_BASE_URL = "https://sunset-predictor.com/api"
 API_PREDICT_ENDPOINT = f"{API_BASE_URL}/predict/"
+
+# `type` value that makes the API pick the upcoming event (sunrise or sunset).
+EVENT_NEXT = "next"
+PREDICTION_TYPE_SUNRISE = "sunrise"
+PREDICTION_TYPE_SUNSET = "sunset"
