@@ -88,11 +88,15 @@ class SunsetPredictorConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         config_entry: config_entries.ConfigEntry,
     ) -> SunsetPredictorOptionsFlow:
         """Get the options flow."""
-        return SunsetPredictorOptionsFlow()
+        return SunsetPredictorOptionsFlow(config_entry)
 
 
 class SunsetPredictorOptionsFlow(config_entries.OptionsFlow):
     """Handle options for Sunset Predictor."""
+
+    def __init__(self, config_entry: config_entries.ConfigEntry) -> None:
+        """Keep the entry: Home Assistant before 2024.12 does not provide it."""
+        self._entry = config_entry
 
     async def async_step_init(
         self, user_input: dict[str, Any] | None = None
@@ -102,14 +106,14 @@ class SunsetPredictorOptionsFlow(config_entries.OptionsFlow):
 
         if user_input is not None:
             # Only validate against the API if location changed
-            current = {**self.config_entry.data, **self.config_entry.options}
+            current = {**self._entry.data, **self._entry.options}
             lat_changed = user_input["latitude"] != current.get("latitude")
             lon_changed = user_input["longitude"] != current.get("longitude")
 
             if lat_changed or lon_changed:
                 session = async_get_clientsession(self.hass)
                 client = SunsetPredictorApiClient(
-                    session, self.config_entry.data["api_key"]
+                    session, self._entry.data["api_key"]
                 )
                 error = await client.async_validate_key(
                     user_input["latitude"], user_input["longitude"]
@@ -120,7 +124,7 @@ class SunsetPredictorOptionsFlow(config_entries.OptionsFlow):
             if not errors:
                 return self.async_create_entry(title="", data=user_input)
 
-        current = {**self.config_entry.data, **self.config_entry.options}
+        current = {**self._entry.data, **self._entry.options}
 
         return self.async_show_form(
             step_id="init",
