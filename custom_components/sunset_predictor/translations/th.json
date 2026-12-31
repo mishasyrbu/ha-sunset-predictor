@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "ตั้งค่าการผสานรวม Sunset Predictor ของคุณ",
+        "data": {
+          "api_key": "คีย์ API",
+          "latitude": "ละติจูด",
+          "longitude": "ลองจิจูด",
+          "language": "ภาษา",
+          "scan_interval": "ช่วงเวลาอัปเดต (นาที)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "คีย์ API ไม่ถูกต้อง โปรดตรวจสอบคีย์ของคุณแล้วลองอีกครั้ง",
+      "cannot_connect": "ไม่สามารถเชื่อมต่อกับ API ของ Sunset Predictor ได้"
+    },
+    "abort": {
+      "already_configured": "ตำแหน่งนี้ได้รับการกำหนดค่าแล้ว"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ตัวเลือก Sunset Predictor",
+        "data": {
+          "language": "ภาษา",
+          "scan_interval": "ช่วงเวลาอัปเดต (นาที)",
+          "latitude": "ละติจูด",
+          "longitude": "ลองจิจูด"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "เหตุการณ์ดวงอาทิตย์ถัดไป"
+      }
+    }
+  }
+}

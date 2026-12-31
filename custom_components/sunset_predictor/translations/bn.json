@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "আপনার Sunset Predictor ইন্টিগ্রেশন সেট আপ করুন।",
+        "data": {
+          "api_key": "API কী",
+          "latitude": "অক্ষাংশ",
+          "longitude": "দ্রাঘিমাংশ",
+          "language": "ভাষা",
+          "scan_interval": "আপডেটের ব্যবধান (মিনিট)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "API কী সঠিক নয়। অনুগ্রহ করে আপনার কী যাচাই করে আবার চেষ্টা করুন।",
+      "cannot_connect": "Sunset Predictor API-এর সাথে সংযোগ করা যায়নি।"
+    },
+    "abort": {
+      "already_configured": "এই অবস্থানটি ইতিমধ্যে কনফিগার করা আছে।"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sunset Predictor বিকল্পসমূহ",
+        "data": {
+          "language": "ভাষা",
+          "scan_interval": "আপডেটের ব্যবধান (মিনিট)",
+          "latitude": "অক্ষাংশ",
+          "longitude": "দ্রাঘিমাংশ"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "পরবর্তী সূর্য ঘটনা"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "設定您的 Sunset Predictor 整合。",
+        "data": {
+          "api_key": "API 金鑰",
+          "latitude": "緯度",
+          "longitude": "經度",
+          "language": "語言",
+          "scan_interval": "更新間隔（分鐘）"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "API 金鑰無效。請檢查金鑰後再試一次。",
+      "cannot_connect": "無法連線到 Sunset Predictor API。"
+    },
+    "abort": {
+      "already_configured": "此地點已設定。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sunset Predictor 選項",
+        "data": {
+          "language": "語言",
+          "scan_interval": "更新間隔（分鐘）",
+          "latitude": "緯度",
+          "longitude": "經度"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "下一個太陽事件"
+      }
+    }
+  }
+}

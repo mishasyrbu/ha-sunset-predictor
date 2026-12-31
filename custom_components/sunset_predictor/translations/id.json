@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "Siapkan integrasi Sunset Predictor Anda.",
+        "data": {
+          "api_key": "Kunci API",
+          "latitude": "Lintang",
+          "longitude": "Bujur",
+          "language": "Bahasa",
+          "scan_interval": "Interval pembaruan (menit)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Kunci API tidak valid. Periksa kunci Anda dan coba lagi.",
+      "cannot_connect": "Tidak dapat terhubung ke API Sunset Predictor."
+    },
+    "abort": {
+      "already_configured": "Lokasi ini sudah dikonfigurasi."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsi Sunset Predictor",
+        "data": {
+          "language": "Bahasa",
+          "scan_interval": "Interval pembaruan (menit)",
+          "latitude": "Lintang",
+          "longitude": "Bujur"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "Peristiwa matahari berikutnya"
+      }
+    }
+  }
+}

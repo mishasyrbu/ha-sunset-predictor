@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "Thiết lập tích hợp Sunset Predictor của bạn.",
+        "data": {
+          "api_key": "Khóa API",
+          "latitude": "Vĩ độ",
+          "longitude": "Kinh độ",
+          "language": "Ngôn ngữ",
+          "scan_interval": "Khoảng thời gian cập nhật (phút)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Khóa API không hợp lệ. Vui lòng kiểm tra khóa và thử lại.",
+      "cannot_connect": "Không thể kết nối tới API Sunset Predictor."
+    },
+    "abort": {
+      "already_configured": "Địa điểm này đã được cấu hình."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tùy chọn Sunset Predictor",
+        "data": {
+          "language": "Ngôn ngữ",
+          "scan_interval": "Khoảng thời gian cập nhật (phút)",
+          "latitude": "Vĩ độ",
+          "longitude": "Kinh độ"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "Sự kiện mặt trời tiếp theo"
+      }
+    }
+  }
+}

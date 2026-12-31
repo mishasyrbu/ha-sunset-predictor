@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "یکپارچه‌سازی Sunset Predictor خود را راه‌اندازی کنید.",
+        "data": {
+          "api_key": "کلید API",
+          "latitude": "عرض جغرافیایی",
+          "longitude": "طول جغرافیایی",
+          "language": "زبان",
+          "scan_interval": "فاصله به‌روزرسانی (دقیقه)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "کلید API نامعتبر است. لطفاً کلید خود را بررسی کنید و دوباره تلاش کنید.",
+      "cannot_connect": "اتصال به API Sunset Predictor برقرار نشد."
+    },
+    "abort": {
+      "already_configured": "این مکان قبلاً پیکربندی شده است."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "گزینه‌های Sunset Predictor",
+        "data": {
+          "language": "زبان",
+          "scan_interval": "فاصله به‌روزرسانی (دقیقه)",
+          "latitude": "عرض جغرافیایی",
+          "longitude": "طول جغرافیایی"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "رویداد خورشیدی بعدی"
+      }
+    }
+  }
+}
