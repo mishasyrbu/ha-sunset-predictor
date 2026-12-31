@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "Sunset Predictor 통합 구성요소를 설정합니다.",
+        "data": {
+          "api_key": "API 키",
+          "latitude": "위도",
+          "longitude": "경도",
+          "language": "언어",
+          "scan_interval": "업데이트 간격(분)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "API 키가 올바르지 않습니다. 키를 확인하고 다시 시도해 주세요.",
+      "cannot_connect": "Sunset Predictor API에 연결할 수 없습니다."
+    },
+    "abort": {
+      "already_configured": "이 위치는 이미 구성되어 있습니다."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sunset Predictor 옵션",
+        "data": {
+          "language": "언어",
+          "scan_interval": "업데이트 간격(분)",
+          "latitude": "위도",
+          "longitude": "경도"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "다음 태양 이벤트"
+      }
+    }
+  }
+}

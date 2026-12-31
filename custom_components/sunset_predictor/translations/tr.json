@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "Sunset Predictor entegrasyonunuzu kurun.",
+        "data": {
+          "api_key": "API Anahtarı",
+          "latitude": "Enlem",
+          "longitude": "Boylam",
+          "language": "Dil",
+          "scan_interval": "Güncelleme aralığı (dakika)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Geçersiz API anahtarı. Lütfen anahtarınızı kontrol edip tekrar deneyin.",
+      "cannot_connect": "Sunset Predictor API'sine bağlanılamadı."
+    },
+    "abort": {
+      "already_configured": "Bu konum zaten yapılandırılmış."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sunset Predictor Seçenekleri",
+        "data": {
+          "language": "Dil",
+          "scan_interval": "Güncelleme aralığı (dakika)",
+          "latitude": "Enlem",
+          "longitude": "Boylam"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "Sonraki güneş olayı"
+      }
+    }
+  }
+}

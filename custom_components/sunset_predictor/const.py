@@ -20,6 +20,15 @@ SUPPORTED_LANGUAGES = {
     "zh-CN": "中文 (简体)",
     "pt": "Português",
     "hi": "हिन्दी",
+    "tr": "Türkçe",
+    "id": "Bahasa Indonesia",
+    "ko": "한국어",
+    "vi": "Tiếng Việt",
+    "pl": "Polski",
+    "zh-TW": "中文 (繁體)",
+    "th": "ไทย",
+    "fa": "فارسی",
+    "bn": "বাংলা",
 }
 
 API_BASE_URL = "https://sunset-predictor.com/api"

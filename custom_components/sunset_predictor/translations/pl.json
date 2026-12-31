@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunset Predictor",
+        "description": "Skonfiguruj integrację Sunset Predictor.",
+        "data": {
+          "api_key": "Klucz API",
+          "latitude": "Szerokość geograficzna",
+          "longitude": "Długość geograficzna",
+          "language": "Język",
+          "scan_interval": "Interwał aktualizacji (minuty)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Nieprawidłowy klucz API. Sprawdź klucz i spróbuj ponownie.",
+      "cannot_connect": "Nie można połączyć się z API Sunset Predictor."
+    },
+    "abort": {
+      "already_configured": "Ta lokalizacja jest już skonfigurowana."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Sunset Predictor",
+        "data": {
+          "language": "Język",
+          "scan_interval": "Interwał aktualizacji (minuty)",
+          "latitude": "Szerokość geograficzna",
+          "longitude": "Długość geograficzna"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_sun_event": {
+        "name": "Następne zdarzenie słoneczne"
+      }
+    }
+  }
+}
